@@ -1,0 +1,31 @@
+[01-Dec-2025 18:36:44 America/Mexico_City] PHP Warning:  Attempt to read property "nombres" on bool in /home/taqueri2/public_html/fiscalia/controllers/LoginController.php on line 74
+[01-Dec-2025 18:36:44 America/Mexico_City] PHP Warning:  Attempt to read property "apellido_paterno" on bool in /home/taqueri2/public_html/fiscalia/controllers/LoginController.php on line 74
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 70
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 71
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 70
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 71
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 18:37:40 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 70
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 71
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 70
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/tipo_autoridad_modal.php on line 71
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "id_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 18:39:16 America/Mexico_City] PHP Warning:  Attempt to read property "nombre_tipo_autoridad" on array in /home/taqueri2/public_html/fiscalia/views/autoridad/autoridad_modal.php on line 46
+[01-Dec-2025 23:03:02 America/Mexico_City] PHP Warning:  Attempt to read property "nombres" on bool in /home/taqueri2/public_html/fiscalia/controllers/LoginController.php on line 74
+[01-Dec-2025 23:03:02 America/Mexico_City] PHP Warning:  Attempt to read property "apellido_paterno" on bool in /home/taqueri2/public_html/fiscalia/controllers/LoginController.php on line 74
+[01-Dec-2025 23:09:33 America/Mexico_City] Error en getDetalleIndicioParaLog: SQLSTATE[HY093]: Invalid parameter number
+[01-Dec-2025 23:20:47 America/Mexico_City] Error en findCaseByExpediente (IndiciosController): SQLSTATE[HY093]: Invalid parameter number
+[01-Dec-2025 23:24:28 America/Mexico_City] Error en getDetalleIndicioParaLog: SQLSTATE[HY093]: Invalid parameter number
+[02-Dec-2025 00:34:56 America/Mexico_City] Error en findCaseByExpediente (IndiciosController): SQLSTATE[HY093]: Invalid parameter number
+[02-Dec-2025 00:39:52 America/Mexico_City] Error en getDetalleIndicioParaLog: SQLSTATE[HY093]: Invalid parameter number
+[02-Dec-2025 01:30:34 America/Mexico_City] Error en index.php: Call to undefined method LoginController::index()
+[02-Dec-2025 01:30:38 America/Mexico_City] Error en index.php: Call to undefined method LoginController::index()
+[02-Dec-2025 10:44:07 America/Mexico_City] Error en findCaseByExpediente (IndiciosController): SQLSTATE[HY093]: Invalid parameter number
+[02-Dec-2025 10:52:27 America/Mexico_City] Error en getDetalleIndicioParaLog: SQLSTATE[HY093]: Invalid parameter number
+[06-Dec-2025 17:17:35 America/Mexico_City] PHP Warning:  Undefined property: stdClass::$coordinador_region in /home/taqueri2/public_html/fiscalia/controllers/UbicacionController.php on line 87
+[08-Dec-2025 10:35:50 America/Mexico_City] Error en getChartData: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined

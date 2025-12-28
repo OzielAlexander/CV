@@ -1,0 +1,30 @@
+/* Estilos Críticos de Layout */
+@media (min-width: 992px) {
+    /* 1. Mueve el contenedor principal más allá del sidebar */
+    .main-content {
+        margin-left: 256px; 
+        width: calc(100% - 256px); /* Asegura que el ancho restante es correcto */
+    }
+
+    /* 2. Asegurar que la cabecera (Header) ocupe el ancho correcto */
+    .main-content header {
+        width: 100%;
+    }
+
+    /* 3. El contenedor principal (donde están las tarjetas) debe tener un ancho máximo claro */
+    .main-content main {
+        max-width: 100%; /* Permite que Bootstrap maneje el padding interno */
+    }
+    
+    /* 🛑 CORRECCIÓN ESPECÍFICA: Impedir que el .row invada el espacio 🛑 */
+    /* Esto asegura que la grilla de Bootstrap no genere márgenes negativos que desborden el contenedor */
+    .main-content .row {
+        margin-left: 0;
+        margin-right: 0;
+        width: 100%;
+    }
+}
+
+#agenciaContainer .btn {
+    font-size: 0.875rem;
+}

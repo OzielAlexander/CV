@@ -1,0 +1,5 @@
+[03-Dec-2025 22:41:20 America/Mexico_City] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'taqueri2_fiscalia.cat_autoridades' doesn't exist in /home/taqueri2/public_html/fiscalia/ajax/generar_oficio_designacion.php:50
+Stack trace:
+#0 /home/taqueri2/public_html/fiscalia/ajax/generar_oficio_designacion.php(50): PDO->prepare()
+#1 {main}
+  thrown in /home/taqueri2/public_html/fiscalia/ajax/generar_oficio_designacion.php on line 50
